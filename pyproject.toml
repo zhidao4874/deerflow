@@ -8,10 +8,20 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "langchain>=1.2.17",
+    "langgraph>=1.1.10",
+    "modelscope",
     "numpy>=2.4.4",
+    "pandas>=3.0.2",
     "requests>=2.33.1",
+    "torch>=2.11.0",
+    "transformers",
 ]
 
 [build-system]
 requires = ["uv_build>=0.11.7,<0.12.0"]
 build-backend = "uv_build"
+
+
+[tool.uv]
+index-url = "http://mirrors.aliyun.com/pypi/simple/"
